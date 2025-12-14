@@ -1,0 +1,172 @@
+/* style.css */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+
+:root {
+    --primary-blue: #1F2E4D;
+    --accent-lime: #CCFF00;
+    --bg-gray: #E2E5E9;
+    --text-black: #111111;
+    --text-white: #FFFFFF;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Pretendard", sans-serif; }
+
+body {
+    background-color: #F8F9FA;
+    color: var(--text-black);
+    min-height: 100vh;
+}
+
+/* 헤더 */
+header {
+    background-color: #fff; padding: 15px 40px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 2px solid var(--primary-blue);
+}
+.header-left { display: flex; align-items: center; gap: 10px; }
+.logo-icon {
+    width: 40px; height: 40px; background-color: var(--primary-blue);
+    border-radius: 8px; display: flex; justify-content: center; align-items: center;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+.dumbbell { width: 20px; height: 6px; background: #fff; border-radius: 3px; position: relative; }
+.dumbbell::before, .dumbbell::after {
+    content: ''; position: absolute; width: 6px; height: 16px; background: #fff; top: -5px; border-radius: 2px;
+}
+.dumbbell::before { left: -4px; }
+.dumbbell::after { right: -4px; }
+.logo-text-box {
+    background-color: var(--primary-blue); padding: 8px 15px; border-radius: 8px;
+    color: #fff; font-weight: 800; font-size: 16px;
+}
+
+/* 네비게이션 */
+nav { display: flex; gap: 30px; align-items: center; }
+nav a { text-decoration: none; color: #333; font-weight: 700; font-size: 15px; }
+nav a.active { color: #000; font-weight: 800; }
+.logout-btn {
+    background-color: var(--primary-blue); color: #fff; padding: 8px 15px;
+    border-radius: 4px; text-decoration: none; font-size: 13px; font-weight: 700;
+}
+
+.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+/* 환영 문구 */
+.welcome-area { padding: 40px 0 30px 0; }
+.welcome-title { font-size: 28px; font-weight: 800; margin-bottom: 10px; color: #000; }
+.welcome-subtitle { font-size: 16px; color: #555; font-weight: 500; }
+.welcome-highlight { color: var(--primary-blue); font-weight: 900; }
+
+/* 대시보드 */
+.dashboard-grid { display: flex; gap: 20px; height: 480px; margin-bottom: 50px; }
+.blue-card {
+    flex: 1; background-color: var(--primary-blue); border-radius: 12px;
+    padding: 30px; display: flex; flex-direction: column; align-items: center;
+    color: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.score-circle {
+    width: 150px; height: 150px; border-radius: 50%;
+    border: 6px solid #3A4B6B; border-top: 6px solid var(--accent-lime); border-right: 6px solid var(--accent-lime);
+    display: flex; justify-content: center; align-items: center;
+    margin-top: 20px; margin-bottom: 40px;
+}
+.score-text { font-size: 40px; font-weight: 900; color: var(--accent-lime); }
+
+.mission-box { width: 100%; text-align: left; }
+.mission-header { display: flex; justify-content: space-between; margin-bottom: 15px; font-weight: bold; font-size: 15px; }
+.mission-item { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 14px; opacity: 0.8; }
+.mission-item input { accent-color: var(--accent-lime); transform: scale(1.2); }
+.mission-item span.done { text-decoration: line-through; }
+
+.right-panel { flex: 1.4; display: flex; flex-direction: column; gap: 20px; }
+.gray-card {
+    background-color: var(--bg-gray); border-radius: 12px; flex: 1;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    position: relative; text-decoration: none; color: #444; transition: 0.2s;
+}
+.gray-card:hover { background-color: #DDE1E6; }
+.card-center-text { font-size: 16px; font-weight: 700; color: #555; }
+.card-bottom-action {
+    position: absolute; bottom: 20px; right: 20px;
+    display: flex; align-items: center; gap: 10px;
+}
+.btn-circle {
+    width: 32px; height: 32px; background-color: var(--primary-blue);
+    border-radius: 50%; display: flex; justify-content: center; align-items: center;
+    color: #fff; font-size: 14px;
+}
+
+/* 분석 페이지 */
+.analysis-header {
+    background-color: var(--primary-blue); border-radius: 12px; padding: 30px;
+    height: 380px; margin-bottom: 20px; color: #fff; display: flex; flex-direction: column; margin-top: 40px;
+}
+.analysis-title { color: var(--accent-lime); font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+.chart-container {
+    flex: 1; display: flex; align-items: flex-end; justify-content: space-around;
+    padding: 20px 40px 10px 40px; background: rgba(0,0,0,0.1); border-radius: 8px;
+}
+.bar-group { display: flex; flex-direction: column; align-items: center; gap: 8px; height: 100%; justify-content: flex-end; width: 40px; }
+.bar { width: 100%; background-color: rgba(255,255,255,0.2); border-radius: 4px 4px 0 0; position: relative; }
+.bar.active { background-color: var(--accent-lime); }
+.bar-label { font-size: 12px; opacity: 0.7; }
+
+.analysis-bottom { display: flex; gap: 20px; height: 160px; }
+.analysis-small-card {
+    flex: 1; background-color: var(--primary-blue); border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; color: #fff; font-weight: 700; font-size: 16px;
+}
+.btn-light {
+    position: absolute; bottom: 15px; right: 15px;
+    background-color: #D1D5DB; color: #555; padding: 5px 12px;
+    border-radius: 4px; font-size: 12px; font-weight: bold; text-decoration: none;
+}
+
+/* 식단 페이지 */
+.page-title { font-size: 22px; font-weight: 800; margin: 40px 0 20px 0; }
+.upload-box {
+    background-color: #D6DAE0; border-radius: 12px; padding: 30px; height: 280px;
+    position: relative; display: flex; flex-direction: column;
+    justify-content: center; align-items: center; margin-bottom: 30px;
+}
+.step-text { position: absolute; top: 25px; left: 25px; font-weight: 800; font-size: 15px; color: #000; }
+.center-guide { text-align: center; margin-bottom: 15px; font-size: 15px; font-weight: 600; color: #fff; }
+.upload-btn {
+    background-color: var(--primary-blue); color: #fff;
+    padding: 10px 25px; border-radius: 25px; border: none;
+    font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 8px; cursor: pointer;
+}
+
+/* 식단 상세 결과 스타일 */
+.diet-result-card {
+    background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 25px;
+    display: flex; align-items: center; gap: 25px; margin-bottom: 20px;
+}
+.food-thumb { width: 90px; height: 90px; background-color: #eee; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #aaa; font-size: 12px; }
+.nutrition-bar-bg { width: 100%; height: 8px; background: #eee; border-radius: 4px; margin-top: 5px; overflow: hidden; }
+.nutrition-bar-fill { height: 100%; background: var(--primary-blue); border-radius: 4px; }
+.ai-bubble {
+    background-color: rgba(204, 255, 0, 0.1); border: 1px solid var(--primary-blue);
+    border-radius: 12px; padding: 20px; line-height: 1.6; font-size: 15px;
+}
+/* --- [추가] 카드 호버 애니메이션 (실전 프로젝트 참고) --- */
+.gray-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; /* 부드러운 움직임 */
+}
+
+.gray-card:hover {
+    transform: translateY(-5px); /* 위로 5px 살짝 떠오름 */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15); /* 그림자 강조 */
+    border: 1px solid var(--primary-blue); /* 테두리 색상 변경 */
+    cursor: pointer;
+}
+
+footer {
+    background-color: var(--primary-blue);
+    color: rgba(255,255,255,0.7);
+    padding: 30px 0;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 200px; 
+}

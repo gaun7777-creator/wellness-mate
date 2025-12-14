@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>My Wellness Mate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo-icon"><div class="dumbbell"></div></div>
+            <div class="logo-text-box"><span style="color: var(--accent-lime);">My</span> Wellness Mate</div>
+        </div>
+        <nav>
+            <a href="dashboard.html" class="active">나의 대시보드</a>
+            <a href="diet.html">식단 기록/분석</a>
+            <a href="coaching.html">ai 데이터 코칭</a>
+            <a href="index.html" class="logout-btn">로그아웃</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="welcome-area">
+            <h2 class="welcome-title">오늘도 <span class="welcome-highlight">Smart & Energetic</span> 하게! </h2>
+            <p class="welcome-subtitle">
+                <span style="font-weight: bold; color: var(--primary-blue);">나만의 24시간 건강 비서</span>가 당신의 건강 데이터를 분석했어요.
+            </p>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="blue-card">
+                <div class="score-circle">
+                    <span class="score-text">82점</span>
+                </div>
+                <div class="mission-box">
+                    <div class="mission-header">
+                        <span>Today's Mission</span>
+                        <span style="color: var(--accent-lime);">2/3</span>
+                    </div>
+                    <label class="mission-item">
+                        <input type="checkbox" checked disabled>
+                        <span class="done">물 1L 마시기</span>
+                    </label>
+                    <label class="mission-item">
+                        <input type="checkbox" checked disabled>
+                        <span class="done">점심 식후 10분 걷기</span>
+                    </label>
+                    <label class="mission-item">
+                        <input type="checkbox">
+                        <span>저녁 7시 전 식사</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <a href="analysis.html" class="gray-card">
+                    <span class="card-center-text">주간 활동량, 수면패턴 그래프</span>
+                    <div class="card-bottom-action">
+                        <div class="btn-circle">→</div>
+                    </div>
+                </a>
+
+                <a href="diet.html" class="gray-card">
+                    <span class="card-center-text">식단 기록/피드백</span>
+                    <div class="card-bottom-action">
+                        <div class="btn-circle">📷</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+<footer>
+        <div class="container">
+            <p style="margin-bottom: 10px;">
+                <strong>My Wellness Mate</strong> | 나만의 24시간 건강 비서
+            </p>
+           
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo-icon"><div class="dumbbell"></div></div>
+            <div class="logo-text-box"><span style="color: var(--accent-lime);">My</span> Wellness Mate</div>
+        </div>
+        <nav>
+            <a href="dashboard.html">나의 대시보드</a>
+            <a href="analysis.html" class="active">식단 기록/분석</a>
+            <a href="coaching.html">ai 데이터 코칭</a>
+            <a href="index.html" class="logout-btn">로그아웃</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="analysis-header">
+            <div class="analysis-title">주간 수면 및 활동량 추이 분석 (최근 4주)</div>
+            
+            <div class="chart-container">
+                <div class="bar-group">
+                    <div class="bar" style="height: 40%;"></div>
+                    <span class="bar-label">Mon</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 60%;"></div>
+                    <span class="bar-label">Tue</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar active" style="height: 90%;"></div>
+                    <span class="bar-label" style="color: var(--accent-lime); font-weight: bold;">Wed</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 50%;"></div>
+                    <span class="bar-label">Thu</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 70%;"></div>
+                    <span class="bar-label">Fri</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 80%;"></div>
+                    <span class="bar-label">Sat</span>
+                </div>
+                <div class="bar-group">
+                    <div class="bar" style="height: 65%;"></div>
+                    <span class="bar-label">Sun</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="analysis-bottom">
+            <div class="analysis-small-card">
+                누적 리포트 pdf 다운로드
+                <div class="btn-light" style="cursor: pointer;">다운로드</div>
+            </div>
+            <div class="analysis-small-card">
+                1:1 전문가 코칭 예약
+                <a href="coaching.html" class="btn-light">예약 페이지</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
